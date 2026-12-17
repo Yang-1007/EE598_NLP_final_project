@@ -1,0 +1,5 @@
+model,topics,UMass,diversity,internal metric
+kmeans,6,-1.6016363854059181,0.95,silhouette = 0.013
+lda,4,-1.4959189314512276,0.975,perplexity = 1943.241
+nmf,6,-1.5502490791245271,0.9833333333333333,reconstruction error = 45.940
+bertopic,23,-1.7256767875260883,0.8913043478260869,outlier share = 19.7%; UMAP silhouette = 0.568

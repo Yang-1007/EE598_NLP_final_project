@@ -1,0 +1,5 @@
+model,UMass clean,UMass noisy,UMass change,noise words (clean),noise words (noisy),examples (noisy)
+kmeans,-1.6016363854059181,-1.3006084272365128,0.3010279581694053,0,10,"shameful surrender, intellect gebcadredslpittedu, gebcadredslpittedu shameful, gebcadredslpittedu, surrender soon, chastity"
+lda,-1.4959189314512276,-1.5191348797361683,-0.02321594828494078,0,0,
+nmf,-1.5502490791245271,-1.3249344899506517,0.22531458917387548,0,10,"shameful surrender, gebcadredslpittedu, gebcadredslpittedu shameful, surrender soon, intellect gebcadredslpittedu, shameful"
+bertopic,-1.7256767875260883,-1.628207164273197,0.09746962325289132,0,1,gordon
