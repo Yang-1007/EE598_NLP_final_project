@@ -1,8 +1,5 @@
 # Clear Subjects, Fuzzy Leftovers: Comparing Topic Models and Zero-Shot Labels on Short, Noisy Discussion Posts
 
-EE400/EE598 Natural Language Processing, University of Washington, Autumn 2026
-Yang Zhu (yzhu394@uw.edu)
-
 This repository holds the code and results of my final project. The question: how do four topic models (k-means, LDA, NMF and BERTopic) compare at finding clear topics in short, noisy discussion posts, and how well can zero-shot classification then label each post?
 
 Data: the course subset of the 20 Newsgroups corpus, 2,330 posts from four groups (baseball, cars, guns, medicine); 2,213 posts after cleaning. The newsgroup labels are never used to choose settings or to score models. 150 random posts were labelled by hand (50 for tuning, 100 for testing).
