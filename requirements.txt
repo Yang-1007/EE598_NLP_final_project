@@ -1,0 +1,22 @@
+# Installed versions in the conda environment used for the final run (Python 3.11.18).
+# Packages imported by EE598_Final_Project_YangZhu.ipynb and the scripts in checks/.
+bertopic==0.17.4
+contractions==0.1.73
+hdbscan==0.8.44
+ipython==9.19.1
+matplotlib==3.11.2
+nltk==3.10.4
+numpy==2.4.6
+openpyxl==3.1.5
+pandas==3.1.2
+scikit-learn==1.9.1
+seaborn==0.13.2
+sentence-transformers==6.3.0
+spacy==3.8.18
+# torch is the CUDA 12.8 build. It is not on PyPI, so install with the PyTorch index:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+transformers==5.26.0
+umap-learn==0.6.0
+wordcloud==1.9.6
+# spaCy model (installed as en_core_web_sm==3.8.0): python -m spacy download en_core_web_sm
